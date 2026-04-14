@@ -1,0 +1,52 @@
+# Android / Gradle
+.gradle/
+build/
+local.properties
+.navigation/
+captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.ap_
+*.dex
+*.class
+
+# Android Studio
+*.iml
+.idea/
+.idea/libraries/
+.idea/modules.xml
+.idea/workspace.xml
+.idea/navEditor.xml
+.idea/assetWizardSettings.xml
+captures/
+.idea/tasks.xml
+.idea/gradle.xml
+.idea/misc.xml
+.idea/modules/
+.idea/copyright/
+.idea/scopes/
+.idea/runConfigurations/
+.idea/vcs.xml
+
+# Kotlin
+*.kotlin_module
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+ENV/
+.env
+
+# System
+.DS_Store
+Thumbs.db
+
+# Sensitive files
+google-services.json
+secrets.properties
+*.jks
+*.keystore
+*.hprof
